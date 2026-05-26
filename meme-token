@@ -1,0 +1,15 @@
+{
+  "name": "Meme Token List",
+  "logoURI": "https://assets.zyrosite.com/OgskA1d89NqbTYti/tether_usdt-0NZhDtHsXFChfZBK.png",
+  "keywords": ["meme", "custom", "usdt"],
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x1720c120946f9B325d47E6A643dE87a096D04D9F",
+      "name": "Meme Tether",
+      "symbol": "mUSDT",
+      "decimals": 6,
+      "logoURI": "https://assets.zyrosite.com/OgskA1d89NqbTYti/tether_usdt-0NZhDtHsXFChfZBK.png"
+    }
+  ]
+}
